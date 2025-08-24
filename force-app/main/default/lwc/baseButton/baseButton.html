@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Button with Modal">
+        <div class="slds-p-around_medium">
+            <lightning-button label={buttonLabel} onclick={handleOpen}></lightning-button>
+        </div>
+
+        <template if:true={isOpen}>
+            <c-text-modal
+                heading="Update Button Label"
+                default-value={buttonLabel}
+                oncancel={handleCancel}
+                onsave={handleSave}>
+            </c-text-modal>
+        </template>
+    </lightning-card>
+</template>
